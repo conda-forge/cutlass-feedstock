@@ -1,0 +1,24 @@
+c_compiler:
+- vs
+c_compiler_version:
+- '2026'
+c_stdlib:
+- vs
+channel_sources:
+- conda-forge
+channel_targets:
+- conda-forge main
+cuda_compiler:
+- cuda-nvcc
+cuda_compiler_version:
+- '13.4'
+cxx_compiler:
+- vs
+cxx_compiler_version:
+- '2026'
+target_platform:
+- win-arm64
+zip_keys:
+- - cuda_compiler_version
+  - c_compiler_version
+  - cxx_compiler_version
